@@ -1,5 +1,5 @@
 {
-    "id": "b59d698fb84100f9931776866ca0a85fe5ac464dcd5f5985bb34c0ac7f714c76",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/05-fingerprints/FingerprintSimilarityNodeModel/test-fingerprint-similarity.cwf",
     "active": false,
     "nodes": [

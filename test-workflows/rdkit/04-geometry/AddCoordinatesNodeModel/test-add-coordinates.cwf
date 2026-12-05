@@ -1,5 +1,5 @@
 {
-    "id": "f463d5bbda16792119dbba9882acf85ae9154b0c48b4b27beb12eca617a417fa",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/04-geometry/AddCoordinatesNodeModel/test-add-coordinates.cwf",
     "active": false,
     "nodes": [

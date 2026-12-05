@@ -1,5 +1,5 @@
 {
-    "id": "b2b31514c2065b191734231037f380cca637c440918aa725e379cb3bdfef44c4",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/01-converters/MoleculeToInChINodeModel/test-molecule-to-inchi.cwf",
     "active": false,
     "nodes": [

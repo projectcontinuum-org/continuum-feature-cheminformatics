@@ -1,5 +1,5 @@
 {
-    "id": "test-two-component-reaction-001",
+    "version": 1,
     "name": "Test Two Component Reaction Node",
     "active": false,
     "nodes": [

@@ -1,5 +1,5 @@
 {
-    "id": "test-structure-normalizer-001",
+    "version": 1,
     "name": "Test Structure Normalizer Node",
     "active": false,
     "nodes": [

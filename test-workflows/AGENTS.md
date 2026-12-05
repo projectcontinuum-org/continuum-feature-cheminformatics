@@ -18,6 +18,7 @@ Updated when a node is added, renamed, or its behavior changes.
   3. **CreateTableNodeModel** — expected output rows
   4. **SDFDifferenceCheckerNodeModel** — compares actual vs expected; outputs `match_status` per row (`match`, `mismatch`, `left_only`, `right_only`)
 - Test passes when all rows have `match_status = match`
+- Every `.cwf` starts with `"version": 1` (the workflow file-format version the platform requires; a workflow without it is refused) and has no workflow-level `id` (the server assigns run ids). Node and edge `id`s stay.
 
 - Phase/category mapping:
 

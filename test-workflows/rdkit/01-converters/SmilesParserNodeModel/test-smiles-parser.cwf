@@ -1,5 +1,5 @@
 {
-    "id": "a3e3cbe10bd1241730a2c40e4ca8936f60887fe4891678b2b0ad2f644c476d60",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/01-converters/SmilesParserNodeModel/test-smiles-parser.cwf",
     "active": false,
     "nodes": [

@@ -1,5 +1,5 @@
 {
-    "id": "7296d07239e04c5b2b0d79b900c97726313a148177e5e7c1f05b9db122ec70ff",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/05-fingerprints/FingerprintNodeModel/test-fingerprint.cwf",
     "active": false,
     "nodes": [

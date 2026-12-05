@@ -1,5 +1,5 @@
 {
-    "id": "1bebf3607fb555995fa10c39750fc1eaa127a376a9ca7099c8efd540f4c49e4d",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/09-rendering/RDKit2SVGNodeModel/test-rdkit2svg.cwf",
     "active": false,
     "nodes": [

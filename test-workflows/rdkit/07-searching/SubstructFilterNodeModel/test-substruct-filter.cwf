@@ -1,5 +1,5 @@
 {
-    "id": "1fcfe8603548f50c4ca967b0b7e5f848cfa4fc23e53eeb0c1de453accb9c6fc4",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/07-searching/SubstructFilterNodeModel/test-substruct-filter.cwf",
     "active": false,
     "nodes": [

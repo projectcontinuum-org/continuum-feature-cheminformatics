@@ -1,5 +1,5 @@
 {
-    "id": "b636d67e25fbe92216bc4c46475de382a795ada1e113716a272574287d1ee191",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/04-geometry/OptimizeGeometryNodeModel/test-optimize-geometry.cwf",
     "active": false,
     "nodes": [
