@@ -1,5 +1,5 @@
 {
-    "id": "e45da60eed63b78841bfdf15783f421a10b30eebbc91d9858eb7de32349bb1a1",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/02-modifiers/RemoveHsNodeModel/test-remove-hs.cwf",
     "active": false,
     "nodes": [

@@ -1,5 +1,5 @@
 {
-    "id": "test-one-component-reaction-001",
+    "version": 1,
     "name": "Test One Component Reaction Node",
     "active": false,
     "nodes": [

@@ -1,5 +1,5 @@
 {
-    "id": "7b75771a0c43e15b1b472b0e0be52bff1c87aa3f10872d557b82af5076e25449",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/07-searching/MCSNodeModel/test-mcs.cwf",
     "active": false,
     "nodes": [

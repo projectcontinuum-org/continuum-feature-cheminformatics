@@ -1,5 +1,5 @@
 {
-    "id": "0b080eeade239ba2c689fd603a85505939ce41b1e087413a1bb5360e1afcd434",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/02-modifiers/AromatizeNodeModel/test-aromatize.cwf",
     "active": false,
     "nodes": [

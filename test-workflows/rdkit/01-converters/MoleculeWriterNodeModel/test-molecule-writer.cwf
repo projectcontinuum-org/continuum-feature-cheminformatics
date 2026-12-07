@@ -1,5 +1,5 @@
 {
-    "id": "069d04512d3ee9c5e1864ccd4f48fdba771615b64271ea97df9f4843794c2b8f",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/01-converters/MoleculeWriterNodeModel/test-molecule-writer.cwf",
     "active": false,
     "nodes": [

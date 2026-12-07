@@ -1,5 +1,5 @@
 {
-    "id": "43fdbfc2b8602189dea386798672222961ce37ba0553425e4c75733710f25b32",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/01-converters/CanonicalSmilesNodeModel/test-canonical-smiles.cwf",
     "active": false,
     "nodes": [

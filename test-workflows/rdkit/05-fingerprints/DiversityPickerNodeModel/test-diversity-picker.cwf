@@ -1,5 +1,5 @@
 {
-    "id": "0b1a453b1dfa7743ab206a1686d9ba50280fa351ea0a395878cdb67b10724046",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/05-fingerprints/DiversityPickerNodeModel/test-diversity-picker.cwf",
     "active": false,
     "nodes": [

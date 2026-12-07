@@ -1,5 +1,5 @@
 {
-    "id": "6ed66c4681f05d60354d5ca8f76f285c62631007f77bafab78aa506ce873b891",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/03-calculators/CalculateChargesNodeModel/test-calculate-charges.cwf",
     "active": false,
     "nodes": [

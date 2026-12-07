@@ -1,5 +1,5 @@
 {
-    "id": "9fcd0e861923659a7bd2684d28d1b3a41fdc47eddfb6b944a7c4e1c1e638e87f",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/04-geometry/AddConformersNodeModel/test-add-conformers.cwf",
     "active": false,
     "nodes": [

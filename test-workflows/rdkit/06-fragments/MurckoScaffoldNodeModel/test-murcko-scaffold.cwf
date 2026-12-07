@@ -1,5 +1,5 @@
 {
-    "id": "test-murcko-scaffold-001",
+    "version": 1,
     "name": "Test Murcko Scaffold Node",
     "active": false,
     "nodes": [

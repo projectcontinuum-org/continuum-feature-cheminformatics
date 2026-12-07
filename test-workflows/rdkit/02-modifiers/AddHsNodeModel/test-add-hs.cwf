@@ -1,5 +1,5 @@
 {
-    "id": "c7029c5aa21a2f516f80c10affc7ce53d4ae8dd53eb6dbf4f0e4bc18cc743688",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/02-modifiers/AddHsNodeModel/test-add-hs.cwf",
     "active": false,
     "nodes": [

@@ -1,5 +1,5 @@
 {
-    "id": "test-molecule-extractor-001",
+    "version": 1,
     "name": "Test Molecule Extractor Node",
     "active": false,
     "nodes": [

@@ -1,5 +1,5 @@
 {
-    "id": "27f5db3fa23e555985918defb02e538377d0ee81d049063c6209414a23d12f30",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/02-modifiers/KekulizeNodeModel/test-kekulize.cwf",
     "active": false,
     "nodes": [

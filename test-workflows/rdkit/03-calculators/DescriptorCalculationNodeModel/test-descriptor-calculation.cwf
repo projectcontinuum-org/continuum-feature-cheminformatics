@@ -1,5 +1,5 @@
 {
-    "id": "927c9931e0de75f290b3b51f05eeeb0ba154fbafec7084ef184e4123ee8d8d03",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/03-calculators/DescriptorCalculationNodeModel/test-descriptor-calculation.cwf",
     "active": false,
     "nodes": [

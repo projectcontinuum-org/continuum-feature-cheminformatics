@@ -1,5 +1,5 @@
 {
-    "id": "d7339e7f95e12ba8c1d259dfcc915f68fac1ff86c479b67344541c3ec9797f3f",
+    "version": 1,
     "name": "/Users/L001418/Projects/Own/Project-Continuum/continuum-feature-cheminformatics/test-workflows/rdkit/02-modifiers/SaltStripperNodeModel/test-salt-stripper.cwf",
     "active": false,
     "nodes": [

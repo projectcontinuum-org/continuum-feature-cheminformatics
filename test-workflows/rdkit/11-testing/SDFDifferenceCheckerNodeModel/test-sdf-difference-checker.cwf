@@ -1,5 +1,5 @@
 {
-    "id": "test-sdf-difference-checker-001",
+    "version": 1,
     "name": "Test SDF Difference Checker Node",
     "active": false,
     "nodes": [
