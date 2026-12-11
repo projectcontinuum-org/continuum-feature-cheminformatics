@@ -82,7 +82,7 @@ When the user requests a durable behavior change, record it here or in the relev
 
 `continuum-feature-cheminformatics` is a Gradle multi-project that delivers 38 RDKit-powered cheminformatics workflow nodes for the Continuum platform. It runs as a Spring Boot Temporal worker.
 
-- **Build**: Gradle 8.14, Kotlin DSL. Root plugins: `org.jreleaser` (release only). Subprojects use `org.projectcontinuum.feature` and `org.projectcontinuum.worker` convention plugins.
+- **Build**: Gradle 9.9.4, Kotlin DSL, JDK 25. Root plugins: `org.jreleaser` (release only). Subprojects use `org.projectcontinuum.feature` and `org.projectcontinuum.worker` convention plugins.
 - **Subprojects**: `:features:continuum-feature-rdkit` (node library), `:worker` (Spring Boot app)
 - **RDKit JNI binaries**: bundled in `features/continuum-feature-rdkit/src/main/resources/native/<platform>/` and the JAR at `lib/org.RDKit.jar`
 - **Local dev**: `docker/docker-compose.yml` starts Temporal, Kafka, MinIO, Mosquitto, and the Continuum platform services

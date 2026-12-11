@@ -5,11 +5,11 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/License-Apache_2.0-green" alt="License: Apache 2.0">
-  <img src="https://img.shields.io/badge/Kotlin-2.1-blue?logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Spring_Boot-3.4-green?logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Kotlin-2.4.21-blue?logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Spring_Boot-4.2.0-green?logo=springboot&logoColor=white" alt="Spring Boot">
   <img src="https://img.shields.io/badge/Nodes-38-orange" alt="38 Nodes">
   <img src="https://img.shields.io/badge/RDKit-powered-3B82F6" alt="RDKit">
-  <img src="https://img.shields.io/badge/JDK-21-red" alt="JDK 21">
+  <img src="https://img.shields.io/badge/JDK-25-red" alt="JDK 25">
 </div>
 
 ---
@@ -279,7 +279,7 @@ continuum-feature-cheminformatics/
 | **Workflow Orchestration** | [Temporal](https://temporal.io/) | Distributed, fault-tolerant workflow execution |
 | **Event Streaming** | [Apache Kafka](https://kafka.apache.org/) | Progress reporting, workflow event bus |
 | **Data Storage** | [Apache Parquet](https://parquet.apache.org/) on S3/MinIO | Columnar storage for tabular molecular data |
-| **Runtime** | [Spring Boot](https://spring.io/projects/spring-boot) + JDK 21 | Worker application framework |
+| **Runtime** | [Spring Boot](https://spring.io/projects/spring-boot) + JDK 25 | Worker application framework |
 | **Build** | [Gradle](https://gradle.org/) (Kotlin DSL) | Multi-module build with Jib containerization |
 
 ---
@@ -288,7 +288,7 @@ continuum-feature-cheminformatics/
 
 ### Prerequisites
 
-- **JDK 21** -- [Eclipse Temurin](https://adoptium.net/) recommended
+- **JDK 25** -- [Eclipse Temurin](https://adoptium.net/) recommended
 - **Docker & Docker Compose** -- for local infrastructure
 
 ### Quick Start
