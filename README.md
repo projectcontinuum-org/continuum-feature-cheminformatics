@@ -280,6 +280,7 @@ continuum-feature-cheminformatics/
 | **Event Streaming** | [Apache Kafka](https://kafka.apache.org/) | Progress reporting, workflow event bus |
 | **Data Storage** | [Apache Parquet](https://parquet.apache.org/) on S3/MinIO | Columnar storage for tabular molecular data |
 | **Runtime** | [Spring Boot](https://spring.io/projects/spring-boot) + JDK 25 | Worker application framework |
+| **Protobuf** | protobuf-java 4.36.2 | Inherited from the platform (one line); not pinned in this repository |
 | **Build** | [Gradle](https://gradle.org/) (Kotlin DSL) | Multi-module build with Jib containerization |
 
 ---
