@@ -243,7 +243,7 @@ class SubstructFilterNodeModelTest {
         val exception = assertThrows<NodeRuntimeException> {
             nodeModel.execute(properties, inputs, mockOutputWriter, mockProgressCallback)
         }
-        assertTrue(exception.message!!.contains("Invalid SMARTS query"))
+        assertTrue(actual = exception.message.contains(other = "Invalid SMARTS query"))
     }
 
     // ===== Edge Cases =====

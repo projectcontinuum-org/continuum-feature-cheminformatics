@@ -290,7 +290,8 @@ class RGroupDecompositionNodeModel(
                         writer.write(i.toLong(), outputRow)
 
                         if (allRows.isNotEmpty()) {
-                            nodeProgressCallback.report((60 + (i + 1) * 40 / allRows.size).toInt())
+                            // The arithmetic on Int values is already Int, so no conversion is needed.
+                            nodeProgressCallback.report(progressPercentage = 60 + (i + 1) * 40 / allRows.size)
                         }
                     }
                 }

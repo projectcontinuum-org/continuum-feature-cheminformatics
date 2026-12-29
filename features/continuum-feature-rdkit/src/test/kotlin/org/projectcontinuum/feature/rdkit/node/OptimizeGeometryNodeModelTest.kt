@@ -119,10 +119,11 @@ class OptimizeGeometryNodeModelTest {
         val molBlock = outputRow["optimized_mol_block"]
         assertTrue(molBlock is String && molBlock.isNotEmpty(), "Optimized MolBlock should not be empty")
 
-        // Energy should be a positive number
+        // Energy should be a positive number; the preceding instanceof check smart-casts energy to Double, so no
+        // explicit cast is needed to compare it.
         val energy = outputRow["energy"]
         assertTrue(energy is Double, "Energy should be a Double")
-        assertTrue((energy as Double) >= 0.0, "Energy should be non-negative but was $energy")
+        assertTrue(actual = energy >= 0.0, message = "Energy should be non-negative but was $energy")
 
         // Convergence should be a boolean
         val converged = outputRow["converged"]
