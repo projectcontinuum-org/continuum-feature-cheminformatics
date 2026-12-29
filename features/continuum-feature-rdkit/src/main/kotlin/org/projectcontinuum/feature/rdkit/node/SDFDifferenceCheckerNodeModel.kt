@@ -380,7 +380,8 @@ class SDFDifferenceCheckerNodeModel(
                 }
 
                 if (maxRows > 0) {
-                    nodeProgressCallback.report((20 + (i + 1) * 80 / maxRows).toInt())
+                    // The arithmetic on Int values is already Int, so no conversion is needed.
+                    nodeProgressCallback.report(progressPercentage = 20 + (i + 1) * 80 / maxRows)
                 }
             }
         }
